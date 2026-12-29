@@ -1,0 +1,35 @@
+{
+  "process": "heston",
+  "out": "results/v2/heston/42",
+  "seed": 42,
+  "train": 15000,
+  "val": 2000,
+  "test": 256,
+  "epochs": 80,
+  "scenarios": 128,
+  "steps": [
+    100,
+    300,
+    500,
+    1000
+  ],
+  "csv": "data/sp500.csv",
+  "lookback": 60,
+  "horizon": 20,
+  "architecture": "ContextPredictor",
+  "selected_steps": 300,
+  "scale": 1.0,
+  "mean": 0.00014409986240656382,
+  "std": 0.012528427251973971,
+  "sde": {
+    "mu": 0.05,
+    "sigma": 0.2,
+    "dt": 0.003968253968253968,
+    "kappa": 3.0,
+    "theta": 0.04,
+    "xi": 0.35,
+    "rho": -0.6
+  },
+  "test_contexts": 256,
+  "benchmark": "oracle"
+}
